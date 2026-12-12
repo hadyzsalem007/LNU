@@ -1,0 +1,589 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>جامعة الأقصر الأهلية | LNU</title>
+
+    <meta name="description" content="جامعة الأقصر الأهلية - بيئة تعليمية متطورة تجمع بين المعرفة والابتكار.">
+    <meta name="theme-color" content="#173F52">
+
+    <link rel="icon" type="image/jpeg"
+          href="{{ url_for('static', filename='images/logo.jpg') }}">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<header class="site-header">
+
+    <div class="header-top">
+        <span>جامعة الأقصر الأهلية</span>
+        <span>Luxor National University</span>
+    </div>
+
+    <div class="header-main">
+
+        <a href="/" class="brand">
+            <div class="brand-mark">
+                <img
+                    src="{{ url_for('static', filename='images/logo.jpg') }}"
+                    alt="شعار جامعة الأقصر الأهلية"
+                >
+            </div>
+
+            <div class="brand-name">
+                <strong>جامعة الأقصر الأهلية</strong>
+                <small>Luxor National University</small>
+            </div>
+        </a>
+
+        <!-- Mobile Menu Button -->
+        <button
+            class="menu-toggle"
+            id="menuToggle"
+            type="button"
+            aria-label="فتح القائمة"
+            aria-expanded="false"
+            aria-controls="mainNavigation"
+        >
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <!-- Main Navigation -->
+        <nav class="main-nav" id="mainNavigation" aria-label="القائمة الرئيسية">
+
+            <a href="/" class="active">الرئيسية</a>
+            <a href="#about">عن الجامعة</a>
+
+            <div class="nav-dropdown">
+
+                <a href="#faculties" class="dropdown-link" aria-expanded="false">
+                    الكليات <span>⌄</span>
+                </a>
+
+                <div class="dropdown-menu">
+                    <a href="#faculties">الحاسبات والمعلومات والذكاء الاصطناعي</a>
+                    <a href="#faculties">السياحة والآثار</a>
+                    <a href="#faculties">اللغات والترجمة والعلوم الإنسانية</a>
+                    <a href="#faculties">الفنون والتصميم</a>
+                </div>
+
+            </div>
+
+            <a href="#admission">القبول والتسجيل</a>
+            <a href="#news">الأخبار والفعاليات</a>
+            <a href="#contact">اتصل بنا</a>
+
+        </nav>
+
+        <a
+            href="https://lms.lnu.luxor.edu.eg/"
+            class="portal-link"
+            target="_blank"
+            rel="noopener"
+        >
+            بوابة الطلاب
+        </a>
+
+    </div>
+
+</header>
+
+
+<main>
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <div class="hero-image"></div>
+
+        <div class="hero-content">
+
+            <span class="hero-label">
+                LUXOR NATIONAL UNIVERSITY
+            </span>
+
+            <h1>
+                جامعة الأقصر الأهلية
+                <br>
+                <span>نحو مستقبل أكثر تميزاً</span>
+            </h1>
+
+            <p>
+                بيئة تعليمية متطورة تجمع بين المعرفة والابتكار
+                وتفتح آفاقاً جديدة للمستقبل.
+            </p>
+
+            <a href="#about" class="hero-button">
+                اكتشف الجامعة <span>←</span>
+            </a>
+
+        </div>
+
+        <div class="hero-caption">
+            <span>01</span>
+            <span>مدينة طيبة الجديدة — الأقصر</span>
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+
+    <section class="about-section" id="about">
+
+        <div class="about-top">
+
+            <div class="about-heading">
+
+                <span class="about-label">
+                    ABOUT THE UNIVERSITY
+                </span>
+
+                <h2>
+                    المعرفة تبدأ هنا،
+                    <br>
+                    <span>والمستقبل نصنعه معاً.</span>
+                </h2>
+
+            </div>
+
+            <div class="about-description">
+
+                <p>
+                    تسعى جامعة الأقصر الأهلية إلى تقديم تجربة تعليمية
+                    متطورة تجمع بين المعرفة الأكاديمية والتطبيق العملي،
+                    وتعمل على إعداد جيل قادر على مواكبة التغيرات
+                    والمساهمة في بناء المستقبل.
+                </p>
+
+                <a href="https://lnu.edu.eg/" target="_blank" rel="noopener">
+                    تعرف على الجامعة <span>←</span>
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="about-divider"></div>
+
+        <div class="about-facts">
+
+            <div class="about-fact">
+                <span class="fact-number">01</span>
+                <h3>تعليم متطور</h3>
+                <p>برامج تعليمية تواكب احتياجات سوق العمل.</p>
+            </div>
+
+            <div class="about-fact">
+                <span class="fact-number">02</span>
+                <h3>بيئة أكاديمية</h3>
+                <p>مساحة للتعلم والبحث والابتكار.</p>
+            </div>
+
+            <div class="about-fact">
+                <span class="fact-number">03</span>
+                <h3>مستقبل مهني</h3>
+                <p>معرفة وتطبيق لبناء مهارات المستقبل.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CINEMATIC FACULTIES -->
+
+    <section class="cinematic-section" id="faculties">
+
+        <div class="cinematic-heading">
+
+            <span>ACADEMIC LIFE</span>
+
+            <h2>اكتشف عالم كلياتنا</h2>
+
+            <p>
+                بيئة أكاديمية تفتح أمامك آفاق المعرفة والإبداع.
+            </p>
+
+        </div>
+
+        <div class="cinematic-showcase">
+
+            <div class="cinematic-screen">
+
+                <video
+                    id="facultyVideo"
+                    class="faculty-video"
+                    autoplay
+                    muted
+                    loop
+                    playsinline
+                    preload="metadata"
+                    aria-label="عرض تعريفي بالكلية"
+                >
+                    <source
+                        src="{{ url_for('static', filename='videos/computing.mp4') }}"
+                        type="video/mp4"
+                    >
+                </video>
+
+                <div class="video-overlay"></div>
+
+                <div class="video-content">
+
+                    <span class="video-kicker" id="facultyEnglish">
+                        FACULTY OF COMPUTING
+                    </span>
+
+                    <h2 id="facultyTitle">
+                        كلية الحاسبات والمعلومات
+                    </h2>
+
+                    <p id="facultyDescription">
+                        اكتشف عالم التكنولوجيا والبرمجة والذكاء الاصطناعي.
+                    </p>
+
+                    <a
+                        href="https://lnu.edu.eg/"
+                        target="_blank"
+                        rel="noopener"
+                        class="video-button"
+                    >
+                        اكتشف المزيد <span>←</span>
+                    </a>
+
+                </div>
+
+                <div class="video-counter">
+                    <span id="facultyNumber">01</span>
+                    <span class="counter-line"></span>
+                    <span>04</span>
+                </div>
+
+            </div>
+
+
+            <aside class="faculty-selector">
+
+                <div class="selector-heading">
+
+                    <span>OUR FACULTIES</span>
+
+                    <h3>الكليات الأكاديمية</h3>
+
+                    <p>اختر الكلية لاستكشافها</p>
+
+                </div>
+
+
+                <button
+                    class="faculty-option active"
+                    type="button"
+                    data-video="computing.mp4"
+                    data-title="كلية الحاسبات والمعلومات"
+                    data-english="FACULTY OF COMPUTING"
+                    data-description="اكتشف عالم التكنولوجيا والبرمجة والذكاء الاصطناعي."
+                    aria-pressed="true"
+                >
+                    <span class="option-number">01</span>
+
+                    <span class="option-details">
+                        <strong>الحاسبات والمعلومات</strong>
+                        <small>Computing & AI</small>
+                    </span>
+
+                    <span class="option-arrow">←</span>
+                </button>
+
+
+                <button
+                    class="faculty-option"
+                    type="button"
+                    data-video="tourism.mp4"
+                    data-title="كلية السياحة والآثار"
+                    data-english="FACULTY OF TOURISM"
+                    data-description="اكتشف الحضارة المصرية وإدارة التراث والسياحة."
+                    aria-pressed="false"
+                >
+                    <span class="option-number">02</span>
+
+                    <span class="option-details">
+                        <strong>السياحة والآثار</strong>
+                        <small>Tourism & Archaeology</small>
+                    </span>
+
+                    <span class="option-arrow">←</span>
+                </button>
+
+
+                <button
+                    class="faculty-option"
+                    type="button"
+                    data-video="languages.mp4"
+                    data-title="كلية اللغات والترجمة"
+                    data-english="FACULTY OF LANGUAGES"
+                    data-description="تواصل مع العالم من خلال اللغات والثقافات المختلفة."
+                    aria-pressed="false"
+                >
+                    <span class="option-number">03</span>
+
+                    <span class="option-details">
+                        <strong>اللغات والترجمة</strong>
+                        <small>Languages & Translation</small>
+                    </span>
+
+                    <span class="option-arrow">←</span>
+                </button>
+
+
+                <button
+                    class="faculty-option"
+                    type="button"
+                    data-video="arts.mp4"
+                    data-title="كلية الفنون والتصميم"
+                    data-english="FACULTY OF ARTS & DESIGN"
+                    data-description="مساحة أكاديمية للإبداع والتصميم والفنون البصرية."
+                    aria-pressed="false"
+                >
+                    <span class="option-number">04</span>
+
+                    <span class="option-details">
+                        <strong>الفنون والتصميم</strong>
+                        <small>Arts & Design</small>
+                    </span>
+
+                    <span class="option-arrow">←</span>
+                </button>
+
+            </aside>
+
+        </div>
+
+    </section>
+
+
+    <!-- UNIVERSITY NEWS -->
+
+    <section class="news-section" id="news">
+
+        <div class="news-header">
+
+            <div>
+
+                <span class="news-label">
+                    UNIVERSITY NEWS & EVENTS
+                </span>
+
+                <h2>أخبار وفعاليات الجامعة</h2>
+
+                <p>
+                    تابع آخر المستجدات والأنشطة الأكاديمية.
+                </p>
+
+            </div>
+
+            <span class="news-note">
+                نموذج عرض تجريبي
+            </span>
+
+        </div>
+
+
+        <div class="news-grid">
+
+            <article class="news-featured">
+
+                <div
+                    class="news-featured-image"
+                    role="img"
+                    aria-label="صورة تمثل الحياة الجامعية"
+                ></div>
+
+                <div class="news-featured-content">
+
+                    <span class="news-category">
+                        الحياة الجامعية
+                    </span>
+
+                    <h3>
+                        اكتشف الحياة الأكاديمية في جامعة الأقصر الأهلية
+                    </h3>
+
+                    <p>
+                        تعرف على البيئة التعليمية والأنشطة الأكاديمية
+                        والتجارب التي تقدمها الجامعة لطلابها.
+                    </p>
+
+                    <a href="https://lnu.edu.eg/" target="_blank" rel="noopener">
+                        الموقع الرسمي للجامعة ←
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <div class="news-list">
+
+                <article class="news-item">
+
+                    <div class="news-item-number">01</div>
+
+                    <div class="news-item-content">
+
+                        <span class="news-category">
+                            البرامج الأكاديمية
+                        </span>
+
+                        <h3>
+                            تعرف على الكليات والتخصصات الدراسية
+                        </h3>
+
+                        <a href="#faculties">
+                            استكشف الكليات ←
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="news-item">
+
+                    <div class="news-item-number">02</div>
+
+                    <div class="news-item-content">
+
+                        <span class="news-category">
+                            القبول والتسجيل
+                        </span>
+
+                        <h3>
+                            معلومات القبول والتقديم بالجامعة
+                        </h3>
+
+                        <a href="https://lnu.edu.eg/" target="_blank" rel="noopener">
+                            التفاصيل ←
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ADMISSION -->
+
+    <section class="admission-section" id="admission">
+
+        <div>
+
+            <span>ADMISSION</span>
+
+            <h2>ابدأ رحلتك الجامعية</h2>
+
+            <p>
+                اكتشف البرامج الدراسية ومعلومات القبول بالجامعة.
+            </p>
+
+        </div>
+
+        <a href="https://lnu.edu.eg/" target="_blank" rel="noopener">
+            الموقع الرسمي للجامعة ←
+        </a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer" id="contact">
+
+        <div class="footer-content">
+
+            <div>
+
+                <div class="footer-brand">
+
+                    <img
+                        src="{{ url_for('static', filename='images/logo.jpg') }}"
+                        alt="شعار جامعة الأقصر الأهلية"
+                    >
+
+                    <strong>جامعة الأقصر الأهلية</strong>
+
+                </div>
+
+                <p>
+                    جامعة الأقصر الأهلية، بيئة تعليمية تسعى
+                    إلى المعرفة والابتكار وصناعة المستقبل.
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <h3>روابط سريعة</h3>
+
+                <a href="#about">عن الجامعة</a>
+                <a href="#faculties">الكليات الأكاديمية</a>
+                <a href="#news">الأخبار والفعاليات</a>
+                <a href="#admission">القبول والتسجيل</a>
+
+            </div>
+
+
+            <div>
+
+                <h3>روابط الجامعة</h3>
+
+                <a href="https://lnu.edu.eg/" target="_blank" rel="noopener">
+                    الموقع الرسمي
+                </a>
+
+                <a href="https://lms.lnu.luxor.edu.eg/" target="_blank" rel="noopener">
+                    بوابة الطلاب
+                </a>
+
+                <p>مدينة طيبة الجديدة — الأقصر</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>© 2026 جامعة الأقصر الأهلية</p>
+
+            <p>Luxor National University</p>
+
+        </div>
+
+    </footer>
+
+</main>
+
+
+<!-- Back To Top -->
+<button id="backToTop" aria-label="العودة إلى الأعلى">↑</button>
+
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+
+</body>
+</html>
